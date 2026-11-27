@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "吳澍齊"
+  },
+  "description": "Translate scientific manuscripts and supporting information into Traditional Chinese with original English, original figures, and an audited offline interactive HTML reader.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "defaultPrompt": "將我上傳的論文與 Supporting Information 全文翻成繁體中文，建立含原始圖表的離線中英互動 HTML，並查核完整性。",
+        "developerName": "吳澍齊",
+        "displayName": "Scientific Paper Bilingual Reader",
+        "longDescription": "逐段繁體中文翻譯科研論文與 SI，保留原文、公式、圖表、交叉引用及閱讀筆記，產出單一離線 HTML，並查核完整性。",
+        "shortDescription": "論文中英全文與圖表對照"
+      }
+    }
+  },
+  "name": "paper-bilingual-figure-audit",
+  "version": "0.1.0"
+}
